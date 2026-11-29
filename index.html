@@ -5,14 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hope McBride | GIS Developer & Cartographer</title>
     <meta name="description" content="Portfolio of Hope McBride: web mapping applications, award-winning cartographic design, and GIS data work.">
+    <meta name="theme-color" content="#5b3fd0">
+    <link rel="canonical" href="https://harpisthope.github.io/ProfessionalPortfolio/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Hope McBride | GIS Developer & Cartographer">
+    <meta property="og:description" content="Web mapping applications, award-winning cartographic design, and GIS data work.">
+    <meta property="og:url" content="https://harpisthope.github.io/ProfessionalPortfolio/">
+    <meta property="og:image" content="https://harpisthope.github.io/ProfessionalPortfolio/images/foreignhokkaido-feature.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🗺️</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <div class="container">
+    <main id="main" class="container">
 
         <!-- Hero / About -->
         <header class="hero">
@@ -25,6 +35,7 @@
                     <a class="btn btn-primary" href="#featured">See my capstone</a>
                     <a class="btn" href="resume.html">Resume / CV</a>
                     <a class="btn" href="https://www.linkedin.com/in/hope-m-151a5a242" target="_blank" rel="noopener">LinkedIn</a>
+                    <a class="btn" href="https://github.com/HarpistHope" target="_blank" rel="noopener">GitHub</a>
                 </div>
             </div>
             <ul class="stats" aria-label="Portfolio at a glance">
@@ -44,36 +55,51 @@
         </nav>
 
         <!-- Featured capstone -->
-        <section id="featured">
-            <h2>Capstone</h2>
-            <article class="feature">
+        <section id="featured" aria-labelledby="h-featured">
+            <h2 id="h-featured">Capstone</h2>
+            <article class="feature feature-stack">
                 <div class="feature-image">
-                    <img src="images/foreignhokkaido-feature.jpg" alt="ForeignHokkaido web map showing snow zones and services in Oshima and Hiyama, Hokkaido" loading="lazy">
+                    <img src="images/foreignhokkaido-feature.jpg" alt="ForeignHokkaido web map in English, showing the Shiriuchi Town boundary highlighted, the Map Controls panel at left and the town popup listing mapped facilities at right" decoding="async">
                 </div>
                 <div class="feature-body">
                     <p class="course">GEOG 778 &middot; Capstone</p>
                     <h3>ForeignHokkaido</h3>
                     <p class="lead">A free, bilingual, mobile-first map for Assistant Language Teachers in southwestern Hokkaido.</p>
-                    <p><strong>Purpose.</strong> New ALTs must find hospitals, shelters, garbage rules and winter hazards in a second language, across dozens of Japanese-only websites. This puts the answers on one English and Japanese map for all 18 municipalities of Oshima and Hiyama.</p>
-                    <p><strong>Method.</strong> Esri JavaScript SDK on GitHub Pages with ArcGIS Online hosted layers, SQL and Arcade queries, a nearest-three lookup, winter and summer modes, and Survey123 community layers. Tested with a group of ALTs.</p>
+                    <div class="feature-cols">
+                        <div>
+                            <p><strong>Purpose.</strong> New ALTs must find hospitals, shelters, garbage rules and winter hazards in a second language, across dozens of Japanese-only websites. This puts the answers on one English and Japanese map for all 18 municipalities of Oshima and Hiyama.</p>
+                            <p><strong>Method.</strong> Esri JavaScript SDK on GitHub Pages with ArcGIS Online hosted layers, SQL attribute filters, spatial queries and Arcade popup expressions, a nearest-three lookup, winter and summer modes, and Survey123 community layers.</p>
+                        </div>
+                        <div>
+                            <p><strong>Outcome.</strong> A bilingual garbage-rules dataset covering all 18 municipalities, each with a verification status, check date and source link, shaped by a needs survey of 14 ALTs and tested with ALT users on phones and computers.</p>
+                            <p><strong>Takeaway.</strong> Scope had to be narrowed early, and a fully bilingual app meant building a localization layer for everything the SDK does not translate on its own.</p>
+                        </div>
+                    </div>
                     <div class="card-footer">
                         <span class="tag">Esri JS SDK</span>
                         <span class="tag">Survey123</span>
                         <span class="tag">Arcade</span>
-                        <a href="https://harpisthope.github.io/GEOG_778/" target="_blank" rel="noopener" class="card-link">Open the live map &rarr;</a>
+                        <span class="links">
+                            <a href="https://harpisthope.github.io/GEOG_778/" target="_blank" rel="noopener" class="card-link">Open the live map &rarr;</a>
+                            <a href="https://github.com/HarpistHope/GEOG_778" target="_blank" rel="noopener" class="card-link">Code &rarr;</a>
+                            <!-- Add these once the files are in place:
+                            <a href="pdfs/foreignhokkaido-executive-summary.pdf" target="_blank" rel="noopener" class="card-link">Executive summary (PDF) &rarr;</a>
+                            <a href="PASTE-DEMO-VIDEO-URL" target="_blank" rel="noopener" class="card-link">Demo video &rarr;</a>
+                            -->
+                        </span>
                     </div>
                 </div>
             </article>
         </section>
 
         <!-- Web mapping progression -->
-        <section id="web-apps">
-            <h2>Web Mapping &amp; Applications</h2>
+        <section id="web-apps" aria-labelledby="h-web">
+            <h2 id="h-web">Web Mapping &amp; Applications</h2>
             <p class="section-intro">Five projects in the order I built them, from a first Leaflet map to a team-built museum-style exhibit and a serverless full-stack app.</p>
             <div class="project-grid">
 
                 <article class="card">
-                    <div class="card-image"><img src="images/passengercounttrends.jpg" alt="Passenger Count Trends interactive map" loading="lazy"></div>
+                    <div class="card-image"><img src="images/passengercounttrends.jpg" alt="Passenger Count Trends interactive map" loading="lazy" decoding="async"></div>
                     <div>
                         <p class="course">GEOG 575 &middot; Lab 1</p>
                         <h3>Passenger Count Trends</h3>
@@ -88,7 +114,7 @@
                 </article>
 
                 <article class="card">
-                    <div class="card-image"><img src="images/usnaturalamenitiesscale.jpg" alt="U.S. Natural Amenities Scale multivariate visualization" loading="lazy"></div>
+                    <div class="card-image"><img src="images/usnaturalamenitiesscale.jpg" alt="U.S. Natural Amenities Scale multivariate visualization" loading="lazy" decoding="async"></div>
                     <div>
                         <p class="course">GEOG 575 &middot; Lab 2</p>
                         <h3>U.S. Natural Amenities Scale</h3>
@@ -103,7 +129,7 @@
                 </article>
 
                 <article class="card">
-                    <div class="card-image"><img src="images/astrojourneys.jpg" alt="AstroJourneys interactive story of the U.S. space program" loading="lazy"></div>
+                    <div class="card-image"><img src="images/astrojourneys.jpg" alt="AstroJourneys interactive story of the U.S. space program" loading="lazy" decoding="async"></div>
                     <div>
                         <p class="course">GEOG 575 &middot; Team Final</p>
                         <h3>AstroJourneys</h3>
@@ -118,7 +144,7 @@
                 </article>
 
                 <article class="card">
-                    <div class="card-image"><img src="images/godivepure.jpg" alt="GoDivePure map of Great Lakes dive sites" loading="lazy"></div>
+                    <div class="card-image"><img src="images/godivepure.jpg" alt="GoDivePure map of Great Lakes dive sites" loading="lazy" decoding="async"></div>
                     <div>
                         <p class="course">GEOG 576 &middot; Midterm</p>
                         <h3>GoDivePure</h3>
@@ -133,7 +159,7 @@
                 </article>
 
                 <article class="card">
-                    <div class="card-image"><img src="images/pugetsoundwatch.jpg" alt="PugetSoundWatch whale and wildlife sighting map" loading="lazy"></div>
+                    <div class="card-image"><img src="images/pugetsoundwatch.jpg" alt="PugetSoundWatch whale and wildlife sighting map" loading="lazy" decoding="async"></div>
                     <div>
                         <p class="course">GEOG 576 &middot; Final</p>
                         <h3>PugetSoundWatch</h3>
@@ -152,13 +178,13 @@
         </section>
 
         <!-- Cartography -->
-        <section id="cartography">
-            <h2>Cartographic Design</h2>
+        <section id="cartography" aria-labelledby="h-carto">
+            <h2 id="h-carto">Cartographic Design</h2>
             <p class="section-intro">Print maps from GEOG 370, where I learned layout, typography, generalization and making a visual argument.</p>
 
             <article class="feature feature-award">
                 <div class="feature-image">
-                    <img src="images/unchartedwaters-feature.jpg" alt="Uncharted Waters map poster on the history of seafloor mapping" loading="lazy">
+                    <img src="images/unchartedwaters-full.jpg" alt="Uncharted Waters map poster on the history of seafloor mapping" loading="lazy">
                 </div>
                 <div class="feature-body">
                     <p class="course">GEOG 370 &middot; Final</p>
@@ -180,7 +206,7 @@
             <div class="project-grid">
 
                 <article class="card">
-                    <div class="card-image"><img src="images/itselectric.jpg" alt="It's Electric classed choropleth map" loading="lazy"></div>
+                    <div class="card-image"><img src="images/itselectric.jpg" alt="It's Electric classed choropleth map" loading="lazy" decoding="async"></div>
                     <div>
                         <p class="course">GEOG 370 &middot; Lab 3</p>
                         <h3>It&rsquo;s Electric</h3>
@@ -195,7 +221,7 @@
                 </article>
 
                 <article class="card">
-                    <div class="card-image"><img src="images/africamapposter.jpg" alt="Africa physical geography reference map" loading="lazy"></div>
+                    <div class="card-image"><img src="images/africamapposter.jpg" alt="Africa physical geography reference map" loading="lazy" decoding="async"></div>
                     <div>
                         <p class="course">GEOG 370 &middot; Lab 2</p>
                         <h3>Africa Reference Map</h3>
@@ -210,7 +236,7 @@
                 </article>
 
                 <article class="card">
-                    <div class="card-image"><img src="images/oregonmapposter.jpg" alt="Oregon regional map" loading="lazy"></div>
+                    <div class="card-image"><img src="images/oregonmapposter.jpg" alt="Oregon regional map" loading="lazy" decoding="async"></div>
                     <div>
                         <p class="course">GEOG 370 &middot; Lab 1</p>
                         <h3>Oregon Regional Map</h3>
@@ -228,14 +254,14 @@
         </section>
 
         <!-- Professional GIS work -->
-        <section id="practice">
-            <h2>GIS in Practice</h2>
+        <section id="practice" aria-labelledby="h-practice">
+            <h2 id="h-practice">GIS in Practice</h2>
             <p class="section-intro">The data work behind the maps, done for real organizations.</p>
             <div class="project-grid two-up">
 
                 <article class="card card-text">
                     <div>
-                        <p class="course">Wisconsin State Cartographer&rsquo;s Office &middot; Apr&ndash;Oct 2026</p>
+                        <p class="course">Wisconsin State Cartographer&rsquo;s Office &middot; Summer 2026</p>
                         <h3>Georeferencing Historical Right-of-Way Plats</h3>
                         <p><strong>Purpose.</strong> Make historical Wisconsin Department of Transportation right-of-way plats usable as spatial data.</p>
                         <p><strong>Method.</strong> Georeferenced the plats in ArcGIS Pro in collaboration with WisDOT.</p>
@@ -245,7 +271,7 @@
 
                 <article class="card card-text">
                     <div>
-                        <p class="course">Arthur H. Robinson Map Library &middot; Jan&ndash;May 2026</p>
+                        <p class="course">Arthur H. Robinson Map Library &middot; Spring 2026</p>
                         <h3>Geospatial Data Cataloging &amp; Metadata</h3>
                         <p><strong>Purpose.</strong> Keep the library&rsquo;s annual intake of geospatial datasets findable for regional research.</p>
                         <p><strong>Method.</strong> Cataloged datasets across 72 Wisconsin counties and published ISO-compliant metadata.</p>
@@ -257,18 +283,21 @@
         </section>
 
         <!-- Skills -->
-        <section id="skills">
-            <h2>Skills &amp; Tools</h2>
+        <section id="skills" aria-labelledby="h-skills">
+            <h2 id="h-skills">Skills &amp; Tools</h2>
             <p class="section-intro">UW&ndash;Madison M.S. in Cartography &amp; GIS coursework: GEOG 370, 377, 378, 574, 575, 576, 579 and 778, including spatial database design and SQL in pgAdmin 4.</p>
             <div class="skills">
-                <div><h3>Web mapping</h3><p class="chips"><span>Esri JavaScript SDK</span><span>Leaflet</span><span>D3.js</span><span>ArcGIS Online</span><span>Survey123</span><span>HTML / CSS / JavaScript</span></p></div>
-                <div><h3>GIS &amp; data</h3><p class="chips"><span>ArcGIS Pro</span><span>Spatial analysis</span><span>Georeferencing</span><span>ISO metadata</span><span>SQL &amp; pgAdmin4</span><span>Python</span></p></div>
-                <div><h3>Design</h3><p class="chips"><span>Cartographic design</span><span>Adobe Illustrator</span><span>Mobile-first UI</span><span>Bilingual (EN / 日本語) interfaces</span></p></div>
+                <div><h3>Web mapping</h3><ul class="chips"><li>Esri JavaScript SDK</li><li>Leaflet</li><li>D3.js</li><li>ArcGIS Online</li><li>Survey123</li><li>HTML / CSS / JavaScript</li></ul></div>
+                <div><h3>GIS &amp; data</h3><ul class="chips"><li>ArcGIS Pro</li><li>Spatial analysis</li><li>Georeferencing</li><li>ISO metadata</li><li>SQL &amp; pgAdmin4</li><li>Python</li></ul></div>
+                <div><h3>Design</h3><ul class="chips"><li>Cartographic design</li><li>Adobe Illustrator</li><li>Mobile-first UI</li><li>Bilingual (EN / 日本語) interfaces</li></ul></div>
             </div>
         </section>
 
+    </main>
+
+    <div class="container">
         <footer>
-            <p><a href="resume.html">Resume / CV</a> &middot; <a href="https://www.linkedin.com/in/hope-m-151a5a242" target="_blank" rel="noopener">LinkedIn</a></p>
+            <p><a href="resume.html">Resume / CV</a> &middot; <a href="https://www.linkedin.com/in/hope-m-151a5a242" target="_blank" rel="noopener">LinkedIn</a> &middot; <a href="https://github.com/HarpistHope" target="_blank" rel="noopener">GitHub</a></p>
             <p>&copy; 2026 Hope McBride. Built for GitHub Pages.</p>
         </footer>
     </div>
