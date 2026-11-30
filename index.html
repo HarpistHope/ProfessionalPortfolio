@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hope McBride | GIS Developer & Cartographer</title>
     <meta name="description" content="Portfolio of Hope McBride: web mapping applications, award-winning cartographic design, and GIS data work.">
-    <meta name="theme-color" content="#5b3fd0">
+    <meta name="theme-color" content="#1f5c45">
     <link rel="canonical" href="https://harpisthope.github.io/ProfessionalPortfolio/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Hope McBride | GIS Developer & Cartographer">
@@ -13,7 +13,10 @@
     <meta property="og:url" content="https://harpisthope.github.io/ProfessionalPortfolio/">
     <meta property="og:image" content="https://harpisthope.github.io/ProfessionalPortfolio/images/foreignhokkaido-feature.jpg">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🗺️</text></svg>">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -29,8 +32,8 @@
             <div class="hero-text">
                 <p class="eyebrow">GIS Developer &amp; Cartographer</p>
                 <h1>Hope McBride</h1>
-                <p class="hero-lead">I build maps and web apps that help people find what they need, in the language they need it.</p>
-                <p>I came to cartography from clinical healthcare, where my job was explaining complex information clearly to people who needed it right away. At UW&ndash;Madison I turned that habit toward maps: award-winning print design, mobile-first web apps, and the careful data work underneath both. I now live and teach in Hokkaido, Japan, which is where my capstone project began.</p>
+                <p class="hero-lead">Crafting maps and data visualizations with a teacher’s eye for detail.</p>
+                <p>I moved from clinical dental hygiene into cartography and GIS, drawn by my interest in mapping, hydrography, and astronomy. My favorite part of clinical work is patient education. I bring the same practice to my maps: clarifying and tailoring complex information according to the needs of my audience. While my primary focus is cartography and GIS, I continue to hold active RDH licenses and remain open to part-time clinical work.</p>
                 <div class="hero-actions">
                     <a class="btn btn-primary" href="#featured">See my capstone</a>
                     <a class="btn" href="resume.html">Resume / CV</a>
@@ -47,7 +50,7 @@
         </header>
 
         <nav class="subnav" aria-label="Sections">
-            <a href="#featured">Capstone</a>
+            <a href="#featured">Practicum</a>
             <a href="#web-apps">Web Mapping</a>
             <a href="#cartography">Cartography</a>
             <a href="#practice">GIS in Practice</a>
@@ -56,24 +59,18 @@
 
         <!-- Featured capstone -->
         <section id="featured" aria-labelledby="h-featured">
-            <h2 id="h-featured">Capstone</h2>
+            <h2 id="h-featured">Practicum Project</h2>
             <article class="feature feature-stack">
                 <div class="feature-image">
                     <img src="images/foreignhokkaido-feature.jpg" alt="ForeignHokkaido web map in English, showing the Shiriuchi Town boundary highlighted, the Map Controls panel at left and the town popup listing mapped facilities at right" decoding="async">
                 </div>
                 <div class="feature-body">
-                    <p class="course">GEOG 778 &middot; Capstone</p>
+                    <p class="course">GEOG 778 &middot; Practicum</p>
                     <h3>ForeignHokkaido</h3>
                     <p class="lead">A free, bilingual, mobile-first map for Assistant Language Teachers in southwestern Hokkaido.</p>
                     <div class="feature-cols">
-                        <div>
-                            <p><strong>Purpose.</strong> New ALTs must find hospitals, shelters, garbage rules and winter hazards in a second language, across dozens of Japanese-only websites. This puts the answers on one English and Japanese map for all 18 municipalities of Oshima and Hiyama.</p>
-                            <p><strong>Method.</strong> Esri JavaScript SDK on GitHub Pages with ArcGIS Online hosted layers, SQL attribute filters, spatial queries and Arcade popup expressions, a nearest-three lookup, winter and summer modes, and Survey123 community layers.</p>
-                        </div>
-                        <div>
-                            <p><strong>Outcome.</strong> A bilingual garbage-rules dataset covering all 18 municipalities, each with a verification status, check date and source link, shaped by a needs survey of 14 ALTs and tested with ALT users on phones and computers.</p>
-                            <p><strong>Takeaway.</strong> Scope had to be narrowed early, and a fully bilingual app meant building a localization layer for everything the SDK does not translate on its own.</p>
-                        </div>
+                        <p><strong>Purpose.</strong> New ALTs in rural Hokkaido must piece together administrative, recreational and community information scattered across municipal websites and available almost entirely in Japanese. ForeignHokkaido gathers and translates this information on one bilingual map for the 18 municipalities of the Oshima and Hiyama subprefectures.</p>
+                        <p><strong>Method.</strong> Esri JavaScript SDK on GitHub Pages with ArcGIS Online hosted layers, SQL attribute filters, spatial queries and Arcade popup expressions, a nearest-three lookup, winter and summer modes, and Esri Survey123 community layers. A bilingual garbage-rules dataset for all 18 municipalities carries a verification status and source link for each entry. A needs survey of 14 ALTs shaped the project scope, and ALT users conducted final product testing on both phones and computers.</p>
                     </div>
                     <div class="card-footer">
                         <span class="tag">Esri JS SDK</span>
@@ -81,11 +78,7 @@
                         <span class="tag">Arcade</span>
                         <span class="links">
                             <a href="https://harpisthope.github.io/GEOG_778/" target="_blank" rel="noopener" class="card-link">Open the live map &rarr;</a>
-                            <a href="https://github.com/HarpistHope/GEOG_778" target="_blank" rel="noopener" class="card-link">Code &rarr;</a>
-                            <!-- Add these once the files are in place:
-                            <a href="pdfs/foreignhokkaido-executive-summary.pdf" target="_blank" rel="noopener" class="card-link">Executive summary (PDF) &rarr;</a>
-                            <a href="PASTE-DEMO-VIDEO-URL" target="_blank" rel="noopener" class="card-link">Demo video &rarr;</a>
-                            -->
+                            <a href="https://youtu.be/Zdcv43J8-2o" target="_blank" rel="noopener" class="card-link">Demo video &rarr;</a>
                         </span>
                     </div>
                 </div>
@@ -94,8 +87,7 @@
 
         <!-- Web mapping progression -->
         <section id="web-apps" aria-labelledby="h-web">
-            <h2 id="h-web">Web Mapping &amp; Applications</h2>
-            <p class="section-intro">Five projects in the order I built them, from a first Leaflet map to a team-built museum-style exhibit and a serverless full-stack app.</p>
+            <h2 id="h-web">Web Mapping Applications</h2>
             <div class="project-grid">
 
                 <article class="card">
@@ -104,7 +96,7 @@
                         <p class="course">GEOG 575 &middot; Lab 1</p>
                         <h3>Passenger Count Trends</h3>
                         <p class="lead">My first interactive web map.</p>
-                        <p><strong>Purpose.</strong> Show annual passenger enplanements at 17 major U.S. cities from 2013 to 2023, and prompt questions about why air travel is rising and why some cities lead.</p>
+                        <p><strong>Purpose.</strong> Show annual passenger enplanements at 17 major U.S. cities from 2013 to 2023, and prompt questions about recent air travel trends.</p>
                         <p><strong>Method.</strong> Leaflet proportional symbol map of FAA data, with popups for each city and bar, line and radar charts of decade totals.</p>
                     </div>
                     <div class="card-footer">
@@ -119,8 +111,8 @@
                         <p class="course">GEOG 575 &middot; Lab 2</p>
                         <h3>U.S. Natural Amenities Scale</h3>
                         <p class="lead">A choropleth map linked to a bubble chart, in D3.</p>
-                        <p><strong>Purpose.</strong> Let people compare natural amenities (climate, sunlight, terrain, water) across U.S. states and explore how those factors relate to each other.</p>
-                        <p><strong>Method.</strong> Aggregated USDA county-level data to state averages, classified it with CKMeans, and built coordinated views with D3.js and TopoJSON.</p>
+                        <p><strong>Purpose.</strong> Let people compare natural amenities (climate, sunlight, terrain, water) across U.S. states and explore how those factors relate to the perceived attractiveness of a state.</p>
+                        <p><strong>Method.</strong> Aggregated USDA county-level data to state averages, classified with CKMeans, and built coordinated views with D3.js and TopoJSON.</p>
                     </div>
                     <div class="card-footer">
                         <span class="tag">D3.js</span>
@@ -149,7 +141,7 @@
                         <p class="course">GEOG 576 &middot; Midterm</p>
                         <h3>GoDivePure</h3>
                         <p class="lead">A hub for Michigan's Great Lakes divers.</p>
-                        <p><strong>Purpose.</strong> Bring scattered dive information into one map: shipwrecks, preserves, bathymetry and crowdsourced sites and events. The name nods to the Pure Michigan campaign.</p>
+                        <p><strong>Purpose.</strong> Bring scattered dive information into one map: shipwrecks, preserves, bathymetry, and crowdsourced sites and events. The name nods to the Pure Michigan campaign.</p>
                         <p><strong>Method.</strong> Esri JavaScript SDK with a custom control panel that filters sites by depth and difficulty, plus ArcGIS Online survey forms to log new sites and events.</p>
                     </div>
                     <div class="card-footer">
@@ -164,7 +156,7 @@
                         <p class="course">GEOG 576 &middot; Final</p>
                         <h3>PugetSoundWatch</h3>
                         <p class="lead">A serverless, mobile-first app for whale and wildlife watching.</p>
-                        <p><strong>Purpose.</strong> Go beyond a static sightings log by combining crowdsourced reports with viewing points, ferry routes and stranding-response contacts, to support stewardship in the Puget Sound.</p>
+                        <p><strong>Purpose.</strong> Go beyond a static sightings log by combining crowdsourced reports with viewing points, ferry routes and stranding-response contacts, to support environmental stewardship in the Puget Sound.</p>
                         <p><strong>Method.</strong> ArcGIS Maps SDK on GitHub Pages with hosted layers, Survey123 reporting, an Editor widget and spatial queries by Puget Sound Action Area.</p>
                     </div>
                     <div class="card-footer">
@@ -180,7 +172,6 @@
         <!-- Cartography -->
         <section id="cartography" aria-labelledby="h-carto">
             <h2 id="h-carto">Cartographic Design</h2>
-            <p class="section-intro">Print maps from GEOG 370, where I learned layout, typography, generalization and making a visual argument.</p>
 
             <article class="feature feature-award">
                 <div class="feature-image">
@@ -190,11 +181,11 @@
                     <p class="course">GEOG 370 &middot; Final</p>
                     <h3>Uncharted Waters: An Exploration of Progress in Seafloor Mapping</h3>
                     <p class="awards">
-                        <span class="badge">1st place &middot; Barbara Bartz Petchenik Memorial Award in Cartographic Design, UW&ndash;Madison Geography</span>
-                        <span class="badge">Runner-up &middot; 2026 Wisconsin Land Information Association Map Contest</span>
+                        <span class="badge">1st place &middot; 2026 Barbara Bartz Petchenik Memorial Award in Cartographic Design, UW&ndash;Madison Geography</span>
+                        <span class="badge">Runner-up &middot; 2026 Wisconsin Land Information Association Map Contest, Mapping Poster Category</span>
                     </p>
-                    <p><strong>Purpose.</strong> An informational poster on the history of seafloor mapping, exploration and hydrography, a topic I chose to show my interest in explanatory map posters.</p>
-                    <p><strong>Method.</strong> A showcase of everything from the course: poster layout, typography, generalization and the full ArcGIS Pro and Adobe Illustrator workflow.</p>
+                    <p><strong>Purpose.</strong> An informational poster on the history of seafloor exploration and hydrography.</p>
+                    <p><strong>Method.</strong> A showcase of everything from Geography 370, Intro to Cartography: poster layout, typography, generalization and the full ArcGIS Pro and Adobe Illustrator workflow.</p>
                     <div class="card-footer">
                         <span class="tag">ArcGIS Pro</span>
                         <span class="tag">Adobe Illustrator</span>
@@ -210,9 +201,9 @@
                     <div>
                         <p class="course">GEOG 370 &middot; Lab 3</p>
                         <h3>It&rsquo;s Electric</h3>
-                        <p class="lead">Who is driving electric? A thematic map built to make an argument.</p>
-                        <p><strong>Purpose.</strong> Show how unevenly registered all-electric vehicles are spread across U.S. states in 2023, with callouts on California, the Midwest, Mississippi and Maryland.</p>
-                        <p><strong>Method.</strong> A five-class choropleth of vehicles per 5,000 people (so population size doesn&rsquo;t distort the picture), in an Albers equal-area projection, finished in Illustrator.</p>
+                        <p class="lead">Who is driving electric? A map of EV registrations by state.</p>
+                        <p><strong>Purpose.</strong> Show how registered all-electric vehicles were distributed across U.S. states in 2023, with callouts on outliers in California, the Midwest, Mississippi and Maryland.</p>
+                        <p><strong>Method.</strong> A five-class choropleth of vehicles per 5,000 people in an Albers equal-area projection, finished in Illustrator.</p>
                     </div>
                     <div class="card-footer">
                         <span class="tag">ArcGIS Pro</span>
@@ -240,9 +231,9 @@
                     <div>
                         <p class="course">GEOG 370 &middot; Lab 1</p>
                         <h3>Oregon Regional Map</h3>
-                        <p class="lead">My first static map, about a place I know.</p>
-                        <p><strong>Purpose.</strong> Introduce Oregon, where I used to live in Bend, to a new audience in Wisconsin.</p>
-                        <p><strong>Method.</strong> A custom palette: Oregon Ducks colors for the inset, and greens, purples and browns in the main map for Portland, the woods and the outdoors.</p>
+                        <p class="lead">My first static map, about a place I love.</p>
+                        <p><strong>Purpose.</strong> Introduce my favorite state, Oregon, to a new audience in Wisconsin.</p>
+                        <p><strong>Method.</strong> A custom palette: Oregon Ducks colors for the inset, and greens, purples and browns in the main map reminiscent of Portland and the Great Outdoors.</p>
                     </div>
                     <div class="card-footer">
                         <span class="tag">ArcGIS Pro</span>
@@ -256,15 +247,14 @@
         <!-- Professional GIS work -->
         <section id="practice" aria-labelledby="h-practice">
             <h2 id="h-practice">GIS in Practice</h2>
-            <p class="section-intro">The data work behind the maps, done for real organizations.</p>
             <div class="project-grid two-up">
 
                 <article class="card card-text">
                     <div>
                         <p class="course">Wisconsin State Cartographer&rsquo;s Office &middot; Summer 2026</p>
                         <h3>Georeferencing Historical Right-of-Way Plats</h3>
-                        <p><strong>Purpose.</strong> Make historical Wisconsin Department of Transportation right-of-way plats usable as spatial data.</p>
-                        <p><strong>Method.</strong> Georeferenced the plats in ArcGIS Pro in collaboration with WisDOT.</p>
+                        <p><strong>Purpose.</strong> Make historical Wisconsin Department of Transportation Right-of-Way plats usable as spatial data.</p>
+                        <p><strong>Method.</strong> Georeferenced ROW plats in ArcGIS Pro in collaboration with WisDOT.</p>
                     </div>
                     <div class="card-footer"><span class="tag">Georeferencing</span><span class="tag">ArcGIS Pro</span></div>
                 </article>
@@ -288,7 +278,7 @@
             <p class="section-intro">UW&ndash;Madison M.S. in Cartography &amp; GIS coursework: GEOG 370, 377, 378, 574, 575, 576, 579 and 778, including spatial database design and SQL in pgAdmin 4.</p>
             <div class="skills">
                 <div><h3>Web mapping</h3><ul class="chips"><li>Esri JavaScript SDK</li><li>Leaflet</li><li>D3.js</li><li>ArcGIS Online</li><li>Survey123</li><li>HTML / CSS / JavaScript</li></ul></div>
-                <div><h3>GIS &amp; data</h3><ul class="chips"><li>ArcGIS Pro</li><li>Spatial analysis</li><li>Georeferencing</li><li>ISO metadata</li><li>SQL &amp; pgAdmin4</li><li>Python</li></ul></div>
+                <div><h3>GIS &amp; data</h3><ul class="chips"><li>ArcGIS Pro</li><li>Spatial analysis</li><li>Georeferencing</li><li>ISO metadata</li><li>SQL &amp; pgAdmin4</li><li>Python</li><li>AWS EC2</li></ul></div>
                 <div><h3>Design</h3><ul class="chips"><li>Cartographic design</li><li>Adobe Illustrator</li><li>Mobile-first UI</li><li>Bilingual (EN / 日本語) interfaces</li></ul></div>
             </div>
         </section>
@@ -299,6 +289,7 @@
         <footer>
             <p><a href="resume.html">Resume / CV</a> &middot; <a href="https://www.linkedin.com/in/hope-m-151a5a242" target="_blank" rel="noopener">LinkedIn</a> &middot; <a href="https://github.com/HarpistHope" target="_blank" rel="noopener">GitHub</a></p>
             <p>&copy; 2026 Hope McBride. Built for GitHub Pages.</p>
+            <p class="credit">Favicon adapted from &ldquo;Map&rdquo; by Liberus PJ, from <a href="https://thenounproject.com/browse/icons/term/map/" target="_blank" rel="noopener">Noun Project</a> (<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>).</p>
         </footer>
     </div>
 
