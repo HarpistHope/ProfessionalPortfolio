@@ -325,3 +325,8 @@ a:focus-visible, .btn:focus-visible, .subnav a:focus-visible { outline: 3px soli
     #web-apps .project-grid .card:nth-child(4) { grid-column: 2 / span 2; }
     #web-apps .project-grid .card:nth-child(5) { grid-column: 4 / span 2; }
 }
+/* ===== Phones: three compact buttons in one row ===== */
+@media (max-width: 640px) {
+    .hero-actions { flex-wrap: nowrap; gap: 0.4rem; }
+    .hero-actions .btn { flex: 1 1 0; text-align: center; font-size: 0.82rem; padding: 0.5rem 0.4rem; white-space: nowrap; }
+}
